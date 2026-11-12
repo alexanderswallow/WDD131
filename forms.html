@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <script src="forms.js" defer></script>
+</head>
+<body>
+    <h1>forms demo</h1>
+    
+    <form action="" method="get" id="myForm">
+        <p>
+        <label for="fullName">Name</label>
+        <input type="text" id="fullName" placeholder="enter your full name" required>
+        </p>
+        <p>
+            <label for="dob">DOB</label>
+            <input type="date" id="dob" name="dob" placeholder="mm-dd-yyyy">
+        </p>
+        <p><label for="state">state</label>
+        <select name="state" id="state" required>
+            <option value="">Choose State</option>
+            <option value="ID">Idaho</option>
+            <option value="UT">Utah</option>
+        </select></p>
+        <p><label for="email">Email</label>
+        <input type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your Email"
+        required
+        >
+    </p>
+        <button>Submit </button> 
+        <button>Cancel</button>
+    </form>
+
+</body>
+</html>

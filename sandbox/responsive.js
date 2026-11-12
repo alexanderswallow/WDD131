@@ -1,0 +1,49 @@
+/*
+get the elements that we want to modify
+figure out when the modification should occur
+for each element
+    figure out which one it is
+    output that number
+
+
+figure out where we will displat the message...get a reference
+figure out what day it is
+update the display
+
+*/
+
+function displayWelcome(){
+    const headerEl = document.querySelector("header")
+    const dayindex =new Date().getDay();
+    const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+    const message = `Happy ${days[dayIndex]}`
+    const messageEl = document.createElement("p")
+    messageEl.textContent = message;
+    headerEl.append(messageEl)
+
+}
+function renderNumber(element, index ) {
+    const number = document.createElement("span")
+    number.textContent = index + 1;
+  element.prepend(number);
+
+
+}
+function addIndex() {
+    const scriptureElements = document.querySelectorAll(".scripture")
+    scriptureElements.forEach(renderNumber);
+}
+function toggleMenu(){
+   navEl.classList.toggle("hide");
+   menuBtn.classList.toggle("change")
+}
+
+
+addIndex();
+displayWelcome();
+
+const menuBtn = document.querySelector(".menu-btn");
+const navEl = document.querySelector(".main-nav");
+
+menuBtn.addEventListener("click", toggleMenu);
+
