@@ -60,8 +60,11 @@ body {
 }
 
 .logo {
+    display: block;
     width: 150px;
+    max-width: 150px;
     height: auto;
+    margin: 0 auto;
 }
 
 .page {
