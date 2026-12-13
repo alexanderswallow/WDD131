@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recipe Book</title>
+
+    <meta name="description" content="Find delicious recipes including desserts, entrees, side dishes, and more.">
+
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Recipe Book">
+    <meta property="og:description" content="Browse and search delicious homemade recipes.">
+    <meta property="og:url" content="https://alexanderswallowgithub.io/recipes/">
+    <meta property="og:image" content="images/social-preview-image.png">
+
+   
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Recipe Book">
+    <meta name="twitter:description" content="Browse and search delicious homemade recipes.">
+    <meta name="twitter:image" content="images/social-preview-image.png">
+
+    
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-title">
+        <img src="images/recipe-book-icon.png" alt="Recipe book icon">
+        <h1>Recipe Book</h1>
+    </div>
+</header>
+
+<main>
+
+    <section class="search-section">
+        <form id="searchForm">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Recipes..."
+                aria-label="Search recipes"
+            >
+
+            <button type="submit">
+                <img src="images/search-icon.svg" alt="Search">
+            </button>
+        </form>
+    </section>
+
+    <section id="recipeContainer">
+    </section>
+
+</main>
+
+<footer>
+
+    <a
+        href="https://www.flaticon.com/free-icons/recipe"
+        title="recipe icons"
+    >
+        Recipe icons created by Freepik - Flaticon
+    </a>
+
+    <div class="social">
+        <!-- Social media icons provided under CC from https://www.iconfinder.com/AlfredoCreates -->
+        <a href="#"><img src="images/instagram_icon.svg" alt="instagram icon"></a>
+        <a href="#"><img src="images/youtube_icon.svg" alt="youtube icon"></a>
+        <a href="#"><img src="images/pinterest_icon.svg" alt="pinterest icon"></a>
+    </div>
+
+</footer>
+
+<script src="recipes.js"></script>
+</body>
+</html>
